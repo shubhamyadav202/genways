@@ -8,7 +8,7 @@ export const genToken = async (userId) => {
      console.log("token error")
    }
 
-    
+  
 }
 export const genToken1 = async (email) => {
    try {

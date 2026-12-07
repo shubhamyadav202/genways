@@ -78,7 +78,7 @@ function Registration() {
         onClick={() => navigate("/")}
       >
         <img className="w-[40px]" src={Logo} alt="" />
-        <h1 className="text-[22px] font-sans ">OneCart</h1>
+        <h1 className="text-[22px] font-sans ">Genways</h1>
       </div>
 
       <div className="w-[100%] h-[100px] flex items-center justify-center flex-col gap-[10px]">

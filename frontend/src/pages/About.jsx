@@ -1,6 +1,6 @@
 import React from 'react'
 import Title from '../component/Title'
-import about from '../assets/about.jpg'
+import about from '../assets/about.png'
 import NewLetterBox from '../component/NewLetterBox'
 
 function About() {
@@ -17,11 +17,11 @@ function About() {
             Genways born for smart, seamless shopping—created to deliver quality products, trending styles, and everyday essentials in one place. With reliable service, fast delivery, and great value, Genways makes your online shopping experience simple, satisfying, and stress-free.
           </p>
           <p className='lg:w-[80%] w-[100%] text-[white] md:text-[16px] text-[13px]'>
-             modern shoppers—combining style, convenience, and affordability. Whether it’s fashion, essentials, or trends, we bring everything you need to one trusted platform with fast delivery, easy returns, and a customer-first shopping experience you’ll love.
+             Modern shoppers—combining style, convenience, and affordability. Whether it’s fashion, essentials, or trends, we bring everything you need to one trusted platform with fast delivery, easy returns, and a customer-first shopping experience you’ll love.
           </p>
           <p className='lg:w-[80%] w-[100%] text-[15px] text-[white] lg:text-[18px] mt-[10px] font-bold'>Our Mission</p>
           <p className='lg:w-[80%] w-[100%] text-[white] md:text-[16px] text-[13px]'>
-            Our mission is to redefine online shopping by delivering quality, affordability, and convenience. OneCart connects customers with trusted products and brands, offering a seamless, customer-focused experience that saves time, adds value, and fits every lifestyle and need.
+            Our mission is to redefine online shopping by delivering quality, affordability, and convenience. Genways connects customers with trusted products and brands, offering a seamless, customer-focused experience that saves time, adds value, and fits every lifestyle and need.
           </p>
         </div>
       </div>
