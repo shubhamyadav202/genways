@@ -18,7 +18,7 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(
   cors({
-    origin: ["https://genways.onrender.com", "http://localhost:5174"],
+    origin: ["https://genways.onrender.com", "https://genways-admin.onrender.com"],
     credentials: true,
   }),
 );
