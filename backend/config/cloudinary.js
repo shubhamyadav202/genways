@@ -12,16 +12,20 @@ const uploadOnCloudinary = async (filePath) => {
         if(!filePath){
         return null
     }
-    const uploadResult = await cloudinary.uploader.upload
-    (filePath)
-    fs.unlinkSync(filePath)
+    const uploadResult = await cloudinary.uploader.upload(filePath)
+    if (fs.existsSync(filePath)) {
+        fs.unlinkSync(filePath)
+    }
     return uploadResult.secure_url
 
     
         
     } catch (error) {
-        fs.unlinkSync(filePath)
-        console.log(error)
+        if (filePath && fs.existsSync(filePath)) {
+            fs.unlinkSync(filePath)
+        }
+        console.log("Cloudinary upload error:", error)
+        throw error
     }
     
 }

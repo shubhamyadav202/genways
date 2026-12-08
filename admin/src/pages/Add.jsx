@@ -24,8 +24,12 @@ function Add() {
   let {serverUrl} = useContext(authDataContext)
 
   const handleAddProduct = async (e) => {
-    setLoading(true)
     e.preventDefault()
+    if (!image1 || !image2 || !image3 || !image4) {
+      toast.error("Please upload all 4 product images")
+      return
+    }
+    setLoading(true)
     try {
       let formData = new FormData()
       formData.append("name",name)
@@ -35,10 +39,10 @@ function Add() {
       formData.append("subCategory",subCategory)
       formData.append("bestseller",bestseller)
       formData.append("sizes",JSON.stringify(sizes))
-      formData.append("image1",image1)
-      formData.append("image2",image2)
-      formData.append("image3",image3)
-      formData.append("image4",image4)
+      image1 && formData.append("image1",image1)
+      image2 && formData.append("image2",image2)
+      image3 && formData.append("image3",image3)
+      image4 && formData.append("image4",image4)
 
       let result = await axios.post(serverUrl + "/api/product/addproduct" , formData, {withCredentials:true} )
 
@@ -57,13 +61,14 @@ function Add() {
       setBestSeller(false)
       setCategory("Men")
       setSubCategory("TopWear")
+      setSizes([])
       }
 
       
     } catch (error) {
        console.log(error)
        setLoading(false)
-       toast.error("Add Product Failed")
+       toast.error(error.response?.data?.message || "Add Product Failed")
     }
 
     
