@@ -2,7 +2,7 @@ import React from 'react'
 import { createContext } from 'react'
 export const authDataContext = createContext()
 function AuthContext({ children }) {
-  let serverUrl = "https://genways-backend.onrender.com"
+  let serverUrl = "https://genways-backend.onrender.com";
 
   let value = {
     serverUrl
