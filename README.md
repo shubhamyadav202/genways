@@ -229,4 +229,3 @@ npm run dev
 <div align="center">
   <b>Built with ❤️ for scalable, modern e-commerce experiences.</b>
 </div>
-
